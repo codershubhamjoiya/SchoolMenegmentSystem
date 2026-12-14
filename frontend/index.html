@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduManage | School Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loginView" class="login-screen">
+    <form id="loginForm" class="login-card">
+      <div class="brand-mark">E</div>
+      <h1>EduManage</h1>
+      <p class="muted">School Management System</p>
+      <label>Email</label>
+      <input name="email" type="email" placeholder="admin@gmail.com" required>
+      <label>Password</label>
+      <input name="password" type="password" placeholder="Enter password" required>
+      <button class="btn primary full" type="submit">Login</button>
+      <p id="loginMessage" class="message"></p>
+    </form>
+  </div>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark small">E</span><span>EduManage</span></div>
+      <div class="side-label">MAIN MENU</div>
+      <nav id="navigation">
+        <button class="nav-link active" data-page="dashboard">▦ <span>Dashboard</span></button>
+        <button class="nav-link" data-page="students">♙ <span>Students</span></button>
+        <button class="nav-link" data-page="teachers">♧ <span>Teachers</span></button>
+        <button class="nav-link" data-page="classes">▤ <span>Classes</span></button>
+        <button class="nav-link" data-page="attendance">✓ <span>Attendance</span></button>
+        <button class="nav-link" data-page="exams">▣ <span>Examinations</span></button>
+        <button class="nav-link" data-page="fees">₹ <span>Fees</span></button>
+        <button class="nav-link" data-page="settings">⚙ <span>Settings</span></button>
+      </nav>
+      <button id="logoutBtn" class="logout">↪ <span>Logout</span></button>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="muted small-text">School administration</p>
+          <h2 id="pageTitle">Dashboard</h2>
+        </div>
+        <div class="profile"><div class="avatar">A</div><div><strong id="adminName">Admin</strong><small>Administrator</small></div></div>
+      </header>
+      <section id="pageContent" class="content"></section>
+      <div id="toast" class="toast"></div>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head"><h3 id="modalTitle">Add record</h3><button id="closeModal" class="icon-btn" type="button">✕</button></div>
+      <form id="recordForm">
+        <div id="formFields" class="form-grid"></div>
+        <div class="modal-actions">
+          <button type="button" id="cancelModal" class="btn light">Cancel</button>
+          <button type="submit" class="btn primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
