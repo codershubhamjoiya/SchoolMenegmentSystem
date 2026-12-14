@@ -1,0 +1,22 @@
+
+{
+  "name": "school-management-system",
+  "version": "1.0.0",
+  "description": "School Management System",
+  "private": true,
+  "main": "backend/server.js",
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "start": "npm run start --workspace=backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codershubhamjoiya/SchoolMenegmentSystem.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}

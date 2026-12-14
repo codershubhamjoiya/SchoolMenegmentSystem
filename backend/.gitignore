@@ -1,2 +1,5 @@
-.env
+
 node_modules/
+.env
+**/.env
+backend/schema_sql.sql
