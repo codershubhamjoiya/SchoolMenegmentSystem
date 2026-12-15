@@ -2,7 +2,7 @@
 // EduManage frontend API integration.
 // Existing backend routes are preserved.
 
-const API_BASE = "/api";
+const API_BASE = "http://localhost:4001/api";
 const $ = (selector) => document.querySelector(selector);
 
 let currentPage = "dashboard";

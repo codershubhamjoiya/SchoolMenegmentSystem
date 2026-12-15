@@ -12,14 +12,10 @@ import settingsRouter from "./routers/settingsRouter.js"
 import authRouter from "./routers/authRouter.js"
 import "dotenv/config";
 import path from "path";
-import { fileURLToPath } from "url";
 
 let app = express()
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
 
-app.use(express.static(path.join(__dirname, "../frontend")));
 
 app.use(cors())
 app.use(express.json())
@@ -35,18 +31,15 @@ app.use("/api/auth",authRouter)
 
 
 let connection = mysql.createConnection({
-    host: process.env.DB_HOST || process.env.MYSQLHOST,
-    user: process.env.DB_USER || process.env.MYSQLUSER,
-    password: process.env.DB_PASSWORD || process.env.MYSQLPASSWORD,
-    database: process.env.DB_NAME || process.env.MYSQLDATABASE,
-    port: Number(process.env.DB_PORT || process.env.MYSQLPORT || 3306)
+    host: "localhost",
+    user: "root",
+    password: "Shubham@123",
+    database: "schema_sql"
 });
 
 
-let PORT = process.env.PORT || 4001;
-
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
+app.listen(4001,function(){
+    console.log("Server Started!")
 });
 
 export default connection
